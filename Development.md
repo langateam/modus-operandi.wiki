@@ -32,9 +32,12 @@ Tasks are scheduled in groups called "sprints". A sprint is a schedule-able unit
 
 #### b. Daily Standup Meetings
 Pending client availability, we also will schedule a daily "standup" meeting. The standup meeting follows strict rules and are as follows:
-1. Each person shares exactly the following information: work 
-
-
+1. Each person shares exactly the following information:
+  - work done the previous day
+  - work currently in progress
+  - anything that is blocking/impeding progress
+2. Each person talks for no more than 90 seconds.
+Additional information can be shared in a separate meeting; occasionally, this can be during an extension of the standup meeting, and parties not interested in this information can leave the meeting at this time.
 
 #### c. Task Lifecycle
 | ![](https://cloud.githubusercontent.com/assets/1009114/10568611/9021f13a-75e8-11e5-93f9-585e138d23d8.png) |
