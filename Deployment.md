@@ -29,13 +29,17 @@ https://devcenter.heroku.com/articles/pipelines
 
 Heroku Pipelines should be used to automatically deploy PRs to their own staging applications for integration and user testing.
 
-![](https://cloud.githubusercontent.com/assets/1009114/10568613/96e3532e-75e8-11e5-9524-463378c20931.png)
+| ![](https://cloud.githubusercontent.com/assets/1009114/10568613/96e3532e-75e8-11e5-9524-463378c20931.png) |
+|:---|
+| The list of currently active staging applications, auto-created for each PR |
 
 ##### Heroku Autodeployment
 
 Heroku should auto-deploy `master` to the main staging application.
 
-![](https://cloud.githubusercontent.com/assets/1009114/10568617/9efbbff6-75e8-11e5-9fbe-70037d3af522.png)
+| ![](https://cloud.githubusercontent.com/assets/1009114/10568617/9efbbff6-75e8-11e5-9fbe-70037d3af522.png) |
+|:---|
+| The github deployment section of the Heroku application |
 
 ##### Production Deployments
 
