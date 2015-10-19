@@ -25,5 +25,26 @@ Public projects use Github issues for task management and issue tracking. A sens
 #### b. Commercial Projects
 Private/Commercial projects use Zenhub to provide enhanced project management capabilities which augment the built-in Github issue tracker. The client should be given access to the source code and issue tracker, and encouraged to participate therein.
 
+#### c. Task Lifecycle
+| ![](https://cloud.githubusercontent.com/assets/1009114/10568611/9021f13a-75e8-11e5-93f9-585e138d23d8.png) |
+|:---|
+| This image shows the four stages of a "live" issue: Backlog, Todo, In Progress, Done |
 
+##### 1. Backlog
+Valid issues that have not yet been scheduled for implementation
 
+##### 2. Todo
+Once issues are scheduled for implementation, they are promoted out of the backlog into the "Todo" status. These issues should be prioritized.
+
+##### 3. Current
+Issues that are currently being worked on
+
+##### 4. Done
+Issues that have been implemented, and a PR (Pull Request) with passing tests is pending. 
+
+##### Closed
+Issues can also be closed. Tasks that are completed, tested, and merged, are eventually closed. These are only re-opened if regressions occur. Issues can also be closed if they are invalid, or the client decides that the task in an issue is no longer needed. Any issue can be re-opened at any time.
+
+| ![](https://cloud.githubusercontent.com/assets/1009114/10568615/9c74c91c-75e8-11e5-9189-d1237600c51e.png) | ![](https://cloud.githubusercontent.com/assets/1009114/10568614/9a1e041c-75e8-11e5-96de-2e52fe9b0e0f.png) |
+|:---|:---|
+| A list of outstanding pull requests, each with passing tests (green checkmark) | Each PR should include an automated test suite which must pass in order to be merged. This reduces occurrence of regressions. |
