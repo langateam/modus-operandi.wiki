@@ -1,5 +1,6 @@
 ### Stages
 Deployment occurs in three stages:
+
 1. Development
 2. Staging
 3. Production
