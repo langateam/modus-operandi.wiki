@@ -14,6 +14,7 @@ If the project is open-source, it should contain an MIT license file in the root
 
 ### 2. Task Management
 Tasks should be accomplished via [Github Flow](https://guides.github.com/introduction/flow/). Namely,
+
 1. All work is done on branches (preferably on a local fork)
 2. Submit a Pull Request to `master` once a task is complete
 3. Testing/review is done on PR
