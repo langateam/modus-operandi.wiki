@@ -1,0 +1,42 @@
+## Deployment
+
+### Stages
+Deployment occurs in three stages:
+1. Development
+2. Staging
+3. Production
+
+#### 1. Development
+Development or "dev" deployments are not subject to any QA guidelines. Local dev environments are considered dev deployments; any member of the team can deploy a dev version of the app for purposes of communication, debugging, or to test the deployment process itself. 
+
+#### 2. Staging
+Staging deployments are subject to the same QA rules as production deployments, and the environment should be qualitatively-identical to production deployments. They may differ only in the scale/size of certain infrastructure elements, e.g. disk size, RAM, and so forth. Projects should be deployed to the staging environment approximately once per sprint.
+
+#### 3. Production
+Production deployments are rare, and occur only in the following circumstances:
+- initial release
+- the staging deployment has passed UAT (user acceptance testing)
+
+### Services
+The default and preferred hosting environment is Heroku.
+
+#### Heroku
+Heroku integrates with Github for automated deployment.
+
+##### Heroku Pipelines
+
+https://devcenter.heroku.com/articles/pipelines
+
+Heroku Pipelines should be used to automatically deploy PRs to their own staging applications for integration and user testing.
+
+![](https://cloud.githubusercontent.com/assets/1009114/10568613/96e3532e-75e8-11e5-9524-463378c20931.png)
+
+##### Heroku Autodeployment
+
+Heroku should auto-deploy `master` to the main staging application.
+
+![](https://cloud.githubusercontent.com/assets/1009114/10568617/9efbbff6-75e8-11e5-9fbe-70037d3af522.png)
+
+##### Production Deployments
+
+Production deployments should never occur automatically. Github integration is okay, but a human being must press the button.
