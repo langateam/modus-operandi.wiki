@@ -12,7 +12,7 @@ All projects must be integrated with either TravisCI or CircleCI. TravisCI shoul
 #### c. The License
 If the project is open-source, it should contain an MIT license file in the root of the repository, and/or a declaration of the license in the README.
 
-### Task Management
+### 2. Task Management
 Tasks should be accomplished via [Github Flow](https://guides.github.com/introduction/flow/). Namely,
 1. All work is done on branches (preferably on a local fork)
 2. Submit a Pull Request to `master` once a task is complete
@@ -25,6 +25,17 @@ Public projects use Github issues for task management and issue tracking. A sens
 #### b. Commercial Projects
 Private/Commercial projects use Zenhub to provide enhanced project management capabilities which augment the built-in Github issue tracker. The client should be given access to the source code and issue tracker, and encouraged to participate therein.
 
+### 3. Task Scheduling
+
+#### a. Sprint Kickoff/Review meetings
+Tasks are scheduled in groups called "sprints". A sprint is a schedule-able unit of calendar time, often 1 or 2 weeks, during which a pre-defined list of tasks is to be scheduled and implemented. A Kickoff/Review meeting review the progress of the previous sprint, and schedules work for the next sprint. This meeting will usually last more than 30 minutes, but should not last more than 60 minutes. Off-topic agenda items should be scheduled for a separate meeting.
+
+#### b. Daily Standup Meetings
+Pending client availability, we also will schedule a daily "standup" meeting. The standup meeting follows strict rules and are as follows:
+1. Each person shares exactly the following information: work 
+
+
+
 #### c. Task Lifecycle
 | ![](https://cloud.githubusercontent.com/assets/1009114/10568611/9021f13a-75e8-11e5-93f9-585e138d23d8.png) |
 |:---|
@@ -36,7 +47,7 @@ Valid issues that have not yet been scheduled for implementation
 ##### 2. Todo
 Once issues are scheduled for implementation, they are promoted out of the backlog into the "Todo" status. These issues should be prioritized.
 
-##### 3. Current
+##### 3. In Progreess
 Issues that are currently being worked on
 
 ##### 4. Done
