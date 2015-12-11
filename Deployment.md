@@ -43,3 +43,19 @@ Heroku should auto-deploy `master` to the main staging application.
 ##### Production Deployments
 
 Production deployments should never occur automatically. Github integration is okay, but a human being must press the button.
+
+### Security
+
+#### Credential Management
+
+All credentials should be stored in environment variables. Privileges should be conferred by the machine or system that is running the code. Possession of the source code itself should never confer access to a system.
+
+##### Resources:
+
+- [dotenv](https://www.npmjs.com/package/dotenv) module
+- [heroku environment config](https://devcenter.heroku.com/articles/config-vars#setting-up-config-vars-for-a-deployed-application)
+- [linux environment variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
+- node [process.env](https://nodejs.org/api/process.html#process_process_env)
+
+#### npm packages
+All new projects should use `npm init` to generate a new package.json. This will ensure that the syntax is correct and consistent, and that the module is private by default. If your project does not set `private: true` in the package.json file, that should be added immediately. This prevents inadvertent publishing of private modules and the information/credentials contained therein.
