@@ -6,13 +6,26 @@ Deployment occurs in three stages:
 3. Production
 
 #### 1. Development
-Development or "dev" deployments are not subject to any QA guidelines. Local dev environments are considered dev deployments; any member of the team can deploy a dev version of the app for purposes of communication, debugging, or to test the deployment process itself. 
 
-#### 2. Staging
+##### Description
+Development or "dev" deployments are not subject to any QA guidelines. Local dev environments are considered dev deployments; any member of the team can deploy a dev version of the app for purposes of communication, debugging, or to test the deployment process itself.
+
+In Heroku, dev deployments can be achieved through [Heroku Review Apps](https://devcenter.heroku.com/articles/github-integration-review-apps) which auto-deploy each Pull Request into a separate application.
+
+##### Purpose
+Development deployments are designed to offer the programmer a virtual environment to test and debug during development. It should not be used for any business purpose as it has no expectation of reliability.
+
+#### 2. Staging (UAT)
+
+##### Description
 Staging deployments are subject to the same QA rules as production deployments, and the environment should be qualitatively-identical to production deployments. They may differ only in the scale/size of certain infrastructure elements, e.g. disk size, RAM, and so forth. Projects should be deployed to the staging environment approximately once per sprint.
 
+##### Purpose
+Staging deployments are provided to the client in order to elicit feedback from user testing. UAT, or User Acceptance Testing, is performed on staging deployments. There is no development cycle directly between staging and production; if the deployment is rejected, the development process resumes, and subsequent improvements are again deployed to staging. The deployment is promoted to production only after passing UAT.
+
+
 #### 3. Production
-Production deployments are rare, and occur only in the following circumstances:
+Production deployments occur only in the following circumstances:
 - initial release
 - the staging deployment has passed UAT (user acceptance testing)
 
