@@ -29,6 +29,19 @@ Production deployments occur only in the following circumstances:
 - initial release
 - the staging deployment has passed UAT (user acceptance testing)
 
+### Versioning
+Occasionally it may be desirable to operate multiple deployments simultaneously within a particular stage, but which may contain variations. For example, a client who may want access to "bleeding edge" features to use in their business with minimal UAT, "alpha" and "beta" versions can be deployed to each deployment stage.
+
+Each version is treated as a separate application with its own deployment lifecycle. 
+
+#### Terminology
+
+##### "alpha"
+Alpha releases are tested only by any internal, automated integration/unit testing that runs as part of the project itself. The software in this stage may be missing features and contain obvious defects. Projects in 
+
+##### "beta"
+Beta releases are tested by automated integration/unit tests, are feature-complete, and are typically the result of an alpha release re-entering the development cycle for fixes/improvements.
+
 ### Services
 The default and preferred hosting environment is Heroku.
 
