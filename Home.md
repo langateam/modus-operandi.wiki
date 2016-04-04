@@ -8,11 +8,6 @@ We aim to structure our work on a pedigree of process, aka "best practices" in t
 - [Quality Assurance](https://github.com/balderdash-projects/modus-operandi/wiki/QA)
 - [Deployment Process and Rules](https://github.com/balderdash-projects/modus-operandi/wiki/Deployment)
 
-### Project Management
-
-- [Team Structure and Roles]()
-- [Scheduling, Planning, and Communication]()
-
 > *"Conceptual integrity is the most important consideration in system design"*
 >
 > -- Fred Brooks
