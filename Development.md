@@ -24,7 +24,7 @@ Tasks should be accomplished via [Github Flow](https://guides.github.com/introdu
 Public projects use Github issues for task management and issue tracking. A sensible labeling system should be implemented for issues, and the roadmap should be represented by Milestones.
 
 #### b. Commercial Projects
-Private/Commercial projects use Zenhub to provide enhanced project management capabilities which augment the built-in Github issue tracker. The client should be given access to the source code and issue tracker, and encouraged to participate therein.
+Private/Commercial projects use Zenhub or JIRA to provide enhanced project management capabilities which augment the built-in Github issue tracker. The client should be given access to the source code and issue tracker, and encouraged to participate therein.
 
 ### 3. Task Scheduling
 
